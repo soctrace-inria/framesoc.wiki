@@ -1,6 +1,6 @@
 # Summary
 
-This page describes how to configure a working Eclipse Plug-in Development Environment for Framesoc.
+This page describes how to configure a working Eclipse Plugin Development Environment for Framesoc.
 
 # Requirements 
 
