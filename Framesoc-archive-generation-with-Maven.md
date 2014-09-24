@@ -3,7 +3,7 @@
 This page describes how to generate the deliverable Framesoc archive containing the installable Framesoc features.
 
 # Requirements
-* Follow all the steps to configure a working Framesoc development environment, as explained in [this page](Framesoc Eclipse Plug in Development Environment Setup).
+* Follow all the steps to configure a working Framesoc development environment, as explained in [this page](Framesoc Eclipse Plugin Development Environment Setup).
 
 # Archive Generation
 * Right-click on the `fr.inria.soctrace.maven.master` project
