@@ -6,6 +6,8 @@ This page describes how to configure a working Eclipse Plug-in Development Envir
 
 * Java JDK 7
   *  You can download it from: http://www.oracle.com/technetwork/java/javase/downloads/index.html
+* [optional] MySQL server (optional, since Framesoc uses by default SQLite, which
+  is an embedded DBMS)
 
 # System setup
 
