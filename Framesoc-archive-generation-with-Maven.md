@@ -12,5 +12,5 @@ This page describes how to generate the deliverable Framesoc archive containing 
 * The first time you do this, a configuration dialog is shown. Here, set the following goals in the `Goals` field:
   * clean verify
 * Press "Run"
-* The archive will be generated in the `target` directory inside the `fr.inria.soctrace.maven.repository` project.
+* The archive (Framesoc-*.zip) will be generated in the `target` directory inside the `fr.inria.soctrace.maven.repository` project.
 
