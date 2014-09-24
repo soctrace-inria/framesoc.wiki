@@ -1,0 +1,37 @@
+# Summary
+
+This page describes how to configure a working Eclipse Plug-in Development Environment for Framesoc.
+
+# Requirements 
+
+* Java JDK 7
+  *  You can download it from: http://www.oracle.com/technetwork/java/javase/downloads/index.html
+
+# System setup
+
+After cloning the git repository follow these steps:
+
+* Install the latest version of 'Eclipse for RCP and RAP Developers'
+  * Download the package suitable for your architecture at http://www.eclipse.org/downloads/
+  * Extract it
+  * Go in the `eclipse` folder and launch the executable
+
+* Install the Tycho m2e connector
+  * Window -> Preferences -> Maven -> Discovery
+  * Press the Open Catalog button
+  * Activate the Tycho Configurator
+  * Click on Finish and follow the installation instructions
+  
+* Import in the Eclipse workspace all the plugins contained in the repository `src` directory
+  * Launching Eclipse for the first time you will be asked to set a workspace: 
+    * chose a folder which is outside the repository
+  * Import the Framesoc plugins
+    * File -> Import -> General -> Existing Projects into Workspace
+    * Set the repository `src` as root directory
+    * Be sure that all projects folders are checked
+    * Press Finish
+
+* Build all the plugins
+  * Project -> Clean... (be sure that Build Automatically is checked)
+  * Choose Clean all projects
+  * Press Ok
