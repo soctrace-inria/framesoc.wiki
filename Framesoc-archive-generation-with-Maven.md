@@ -4,6 +4,12 @@ This page describes how to generate the deliverable Framesoc archive containing 
 
 # Requirements
 * Follow all the steps to configure a working Framesoc development environment, as explained in [this page](Framesoc Eclipse Plugin Development Environment Setup).
+* Generate the doc folders for the Framesoc extension points
+  * From the Eclipse main menu: Window > Preferences > Plug-in Development > Compilers
+  * Select the "Schemas" tab
+  * Check the "Generate reference documentation from schemas" entry
+  * Specify `doc` as "Documentation folder"
+  * Rebuild all the projects
 
 # Archive Generation
 * Right-click on the `fr.inria.soctrace.maven.master` project
