@@ -37,3 +37,7 @@ After cloning the [git repository](https://github.com/generoso/framesoc) follow 
   * Project -> Clean... (be sure that Build Automatically is checked)
   * Choose Clean all projects
   * Press Ok
+
+* Launch the Framesoc Eclipse Application
+  * Right click on the `fr.inria.soctrace.framesoc.core` plugin
+  * Run As -> Eclipse Application
