@@ -11,7 +11,7 @@ This page describes how to configure a working Eclipse Plugin Development Enviro
 
 # System setup
 
-After cloning the [git repository](https://github.com/generoso/framesoc) follow these steps:
+After cloning the [git repository](https://github.com/soctrace-inria/framesoc) follow these steps:
 
 * Install the latest version of 'Eclipse for RCP and RAP Developers'
   * Download the package suitable for your architecture at http://www.eclipse.org/downloads/
