@@ -1,4 +1,4 @@
-This wiki page contains the API Changelog for each Framesoc release introducing an API change.
+This wiki page contains the API Changelog for each Framesoc release introducing API changes.
 
 # v1.0.1
 * `IFramesocTool.canLaunch()` method now returns a `ParameterCheckStatus` instead of a simple `boolean`.
