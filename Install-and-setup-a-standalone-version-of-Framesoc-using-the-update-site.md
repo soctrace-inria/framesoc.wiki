@@ -7,11 +7,18 @@ This page describes how to install a standalone version of Framesoc using the up
 - [optional] MySQL server (optional, since Framesoc uses by default SQLite, which
   is an embedded DBMS)
 
-# Procedure
+# Install
 - Download Eclipse and extract the corresponding archive (http://www.eclipse.org/downloads/)
 - Install Framesoc features:
-  - From the Eclipse main menu: Help -> Install New Software
-  - Type the following address in the text field "Work with:"
-    `http://soctrace-inria.github.io/updatesite/`
+  - From the Eclipse main menu: _Help > Install New Software..._
+  - Type the following address in the text field _Work with:_
+    - http://soctrace-inria.github.io/updatesite/
   - Select the feature(s) you want to install
-  - Press "Next" and follow the wizard (accept the license and finish the installation).
+  - Press _Next_ and follow the wizard (accept the license and finish the installation).
+  - At the end of the installation, Eclipse will ask for restart.
+
+# Setup
+- After the Eclipse restart that follows the installation, a configuration wizard will automatically pop up to perform the initial configuration.
+- If no wizard is shown (because, for example, you already had a `.soctrace.conf` configuration file in your user directory), do the following:
+  - Launch the Framesoc perspective: _Windows > Open Perspective > Other... > Framesoc_
+  - Launch the wizard: _Framesoc > Management > Initialize System_
