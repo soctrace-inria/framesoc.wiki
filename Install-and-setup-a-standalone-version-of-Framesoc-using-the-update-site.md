@@ -18,7 +18,7 @@ This page describes how to install a standalone version of Framesoc using the up
   - At the end of the installation, Eclipse will ask for restart.
 
 # Setup
-- After the Eclipse restart that follows the installation, a configuration wizard will automatically pop up to perform the initial configuration.
+- After the restart following a fresh installation, a configuration wizard will automatically pop up to perform the initial configuration.
 - If no wizard is shown (because, for example, you already had a `.soctrace.conf` configuration file in your user directory), do the following:
   - Launch the Framesoc perspective: _Windows > Open Perspective > Other... > Framesoc_
   - Launch the wizard: _Framesoc > Management > Initialize System_
