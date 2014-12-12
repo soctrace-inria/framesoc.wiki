@@ -2,7 +2,7 @@
 
 This page describes how to install a standalone version of Framesoc using a Framesoc archive. 
 
-Be aware that **the simplest (and recommended) way to install Framesoc is via the update site, as described [here](https://github.com/soctrace-inria/framesoc/wiki/Install-and-setup-a-standalone-version-of-Framesoc-using-the-update-site).**
+**Be aware that the simplest (and recommended) way to install Framesoc is using the update site, as described [here](https://github.com/soctrace-inria/framesoc/wiki/Install-and-setup-a-standalone-version-of-Framesoc-using-the-update-site).**
 
 The procedure described on this page has been tested under Eclipse Kepler. For different versions of Eclipse some change could be necessary.
 
