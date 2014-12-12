@@ -10,7 +10,7 @@ The procedure described on this page has been tested under Eclipse Kepler. For d
 - Java JRE 7
 - [optional] MySQL server (optional, since Framesoc uses by default SQLite, which
   is an embedded DBMS)
-- The Framesoc archive (Framesoc-*.zip), generated using the procedure described [here](Framesoc archive generation with Maven).
+- The Framesoc archive (Framesoc-*.zip), generated using the procedure described [here](https://github.com/soctrace-inria/framesoc/wiki/Framesoc-archive-generation-with-Maven).
 
 # Procedure
 - Download Eclipse and extract the corresponding archive (http://www.eclipse.org/downloads/)
