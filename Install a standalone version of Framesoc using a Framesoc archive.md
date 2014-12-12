@@ -1,6 +1,6 @@
 # Summary
 
-This page describes how to install a standalone version of Framesoc. The procedure described has been tested under Eclipse Kepler. For different versions of Eclipse some change could be necessary.
+This page describes how to install a standalone version of Framesoc using a Framesoc archive. The procedure described has been tested under Eclipse Kepler. For different versions of Eclipse some change could be necessary.
 
 # Requirements 
 - Java JRE 7
