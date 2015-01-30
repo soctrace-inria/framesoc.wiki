@@ -19,25 +19,34 @@ After cloning the [git repository](https://github.com/soctrace-inria/framesoc) f
   * Go in the `eclipse` folder and launch the executable
 
 * Install the Tycho m2e connector
-  * Window -> Preferences -> Maven -> Discovery
+  * _Window -> Preferences -> Maven -> Discovery_
   * Press the Open Catalog button
   * Activate the Tycho Configurator
   * Click on Finish and follow the installation instructions
+
+  If the Tycho Configurator is not present in the Catalog, you can still install it using the update site:
+  * From the Eclipse main menu: _Help > Install New Software..._
+  * Type the following address in the text field _Work with:_
+    - http://repo1.maven.org/maven2/.m2e/connectors/m2eclipse-tycho/0.8.0/N/LATEST/
+  * Select the Tycho Configurator
+  * Press _Next_ and follow the wizard (accept the license and finish the installation).
+  * At the end of the installation, Eclipse will ask for restart.
+
   
 * Import in the Eclipse workspace all the plugins contained in the repository `src` directory
   * Launching Eclipse for the first time you will be asked to set a workspace: 
     * chose a folder which is outside the repository
   * Import the Framesoc plugins
-    * File -> Import -> General -> Existing Projects into Workspace
+    * _File -> Import -> General -> Existing Projects into Workspace_
     * Set the repository `src` as root directory
     * Be sure that all projects folders are checked
     * Press Finish
 
 * Build all the plugins
-  * Project -> Clean... (be sure that Build Automatically is checked)
-  * Choose Clean all projects
+  * _Project -> Clean..._ (be sure that Build Automatically is checked)
+  * Choose _Clean all projects_
   * Press Ok
 
 * Launch the Framesoc Eclipse Application
   * Right click on the `fr.inria.soctrace.framesoc.core` plugin
-  * Run As -> Eclipse Application
+  * _Run As -> Eclipse Application_
