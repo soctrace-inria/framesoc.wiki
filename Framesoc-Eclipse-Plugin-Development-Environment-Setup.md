@@ -42,6 +42,10 @@ After cloning the [git repository](https://github.com/soctrace-inria/framesoc) f
     * Be sure that all projects folders are checked
     * Press Finish
 
+* Import in the Eclipse workspace also the plugins available in the [framesoc.importers](https://github.com/soctrace-inria/framesoc.importers) repository
+   * clone [this](https://github.com/soctrace-inria/framesoc.importers) repository
+   * do the same as before to import the plugins in the Eclipse workspace
+ 
 * Build all the plugins
   * _Project -> Clean..._ (be sure that Build Automatically is checked)
   * Choose _Clean all projects_
