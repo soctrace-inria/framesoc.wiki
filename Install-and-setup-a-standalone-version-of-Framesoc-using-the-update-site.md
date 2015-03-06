@@ -23,7 +23,7 @@ This page describes how to install a standalone version of Framesoc using the up
   - Launch the Framesoc perspective: _Windows > Open Perspective > Other... > Framesoc_
   - Launch the wizard: _Framesoc > Management > Initialize System_
 
-## Java Heap Issue
+# Java Heap Issue
 In order to be able to use Framesoc you might need to increase the maximum amount of memory available for the JVM, setting it to at least 4096 MB for best performance. To do this, you need to:
 - Open the `eclipse.ini` file in the root directory of your eclipse installation
 - Look for a line containing the -Xmx variable, like the following:
