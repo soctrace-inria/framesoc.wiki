@@ -13,7 +13,7 @@ The procedure described on this page has been tested under Eclipse Kepler. For d
 - The Framesoc archive (Framesoc-*.zip), generated using the procedure described [here](https://github.com/soctrace-inria/framesoc/wiki/Framesoc-archive-generation-with-Maven).
 
 # Procedure
-- Download Eclipse and extract the corresponding archive (http://www.eclipse.org/downloads/)
+- Download Eclipse (**version 4.3 or higher**) and extract the corresponding archive (http://www.eclipse.org/downloads/)
 - Extract the Framesoc archive and get the feature archive contained inside (fr.inria.soctrace.maven.repository-*.zip) 
 - Install Framesoc features:
   - From the Eclipse main menu: Help -> Install new software
