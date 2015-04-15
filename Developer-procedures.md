@@ -23,3 +23,51 @@ When you add a new page to the Framesoc wiki, you have to update the wiki sideba
 
 - [Create the new page](https://github.com/soctrace-inria/framesoc/wiki/_new).
 - [Update the sidebar](https://github.com/soctrace-inria/framesoc/wiki/_Sidebar/_edit), adding the new page to the right section.
+
+## Make a release of Framesoc
+
+Releasing Framesoc means uploading a new version of the soctrace-inria update site and creating a new GitHub release.
+This section describes the procedure to do all of this.
+
+### Requirements
+Your clones of [**framesoc**](https://github.com/soctrace-inria/framesoc) and [**soctrace-inria.github.io**](https://github.com/soctrace-inria/soctrace-inria.github.io) repositories must be in the same root directory.
+
+For example:
+
+```
+./somedir/framesoc
+./somedir/soctrace-inria.github.io
+```
+
+### Update site creation and upload
+
+- Go to `./somedir/framesoc/src/fr.inria.soctrace.maven.master/`
+
+- Change the version using a command similar to the following:
+```
+./change_framesoc_version.sh 1.2.3
+```
+Note that the version must have the format `x.y.z`.
+
+- If all is OK, commit and push the modifications related to the new version number.
+
+- Build Framesoc.
+```
+./maven_build.sh
+```
+
+- If all is OK, upload the generated update site.
+```
+./upload_framesoc.sh 
+```
+
+### Making a GitHub release
+
+- Go to the Framesoc [release](https://github.com/soctrace-inria/framesoc/releases) page.
+- Press *Draft a new release*.
+- In the *Tag version* text field, specify the version tag in the format `vx.y.z`, where `x.y.z` must be the same as before.
+- In the *Release title* text field, specify the version name using the format `version x.y.z`, where `x.y.z` must be the same as before.
+- Optionally describe the release.
+- Press *Publish Release*.
+
+**Note**: this procedure only releases Framesoc. To release also Framesoc Importers, please refer to [this page](https://github.com/soctrace-inria/framesoc.importers/wiki/Release-Framesoc-Importers).
