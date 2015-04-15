@@ -1,6 +1,6 @@
 # Framesoc User Pages
 
-- [API changelog](https://github.com/soctrace-inria/framesoc/wiki/API-Changelog)
+- [API Changelog](https://github.com/soctrace-inria/framesoc/wiki/API-Changelog)
 - [Install and setup a standalone version of Framesoc using the update site](https://github.com/soctrace-inria/framesoc/wiki/Install-and-setup-a-standalone-version-of-Framesoc-using-the-update-site)
 - [Install and setup a standalone version of Framesoc using a Framesoc archive](https://github.com/soctrace-inria/framesoc/wiki/Install-and-setup-a-standalone-version-of-Framesoc-using-a-Framesoc-archive)
 
