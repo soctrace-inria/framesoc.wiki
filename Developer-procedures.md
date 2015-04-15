@@ -24,7 +24,7 @@ When you add a new page to the Framesoc wiki, you have to update the wiki sideba
 - [Create the new page](https://github.com/soctrace-inria/framesoc/wiki/_new).
 - [Update the sidebar](https://github.com/soctrace-inria/framesoc/wiki/_Sidebar/_edit), adding the new page to the right section.
 
-## Make a release of Framesoc
+## Release Framesoc
 
 Releasing Framesoc means uploading a new version of the soctrace-inria update site and creating a new GitHub release.
 This section describes the procedure to do all of this.
