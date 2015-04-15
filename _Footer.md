@@ -7,7 +7,7 @@
 # Framesoc Developer Pages
 
 - [Developer procedures](https://github.com/soctrace-inria/framesoc/wiki/Developer-Procedures)
-- [Framesoc development environment setup](https://github.com/soctrace-inria/framesoc/wiki/Framesoc-Eclipse-Plugin-Development-Environment-Setup)
+- [Framesoc development environment setup](https://github.com/soctrace-inria/framesoc/wiki/Framesoc-development-environment-setup)
 - [Framesoc archive generation with Maven](https://github.com/soctrace-inria/framesoc/wiki/Framesoc-archive-generation-with-Maven)
 
 
