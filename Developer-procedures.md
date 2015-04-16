@@ -86,3 +86,7 @@ Note that the version must have the format `x.y.z`.
 ## External contributions
 
 External contributions (contributions from people not belonging to the soctrace-inria team) will follow the normal GitHub fork/pull-request procedure.
+
+# API change management
+
+All changes to the public API or the configuration files must be documented in [this wiki page](https://github.com/soctrace-inria/framesoc/wiki/API-changelog). The Framesoc version corresponding to the change must be specified. The page should be updated as soon as the change is merged into the master, so even before the actual release of the version.
