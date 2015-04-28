@@ -13,7 +13,7 @@ This page describes how to configure a working Eclipse Plugin Development Enviro
 
 After cloning the [git repository](https://github.com/soctrace-inria/framesoc) follow these steps:
 
-* Install the latest version of 'Eclipse for RCP and RAP Developers'
+* Install the latest version of 'Eclipse for RCP and RAP Developers' (**version Luna 4.4.2 recommended**) 
   * Download the package suitable for your architecture at http://www.eclipse.org/downloads/
   * Extract it
   * Go in the `eclipse` folder and launch the executable
