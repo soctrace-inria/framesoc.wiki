@@ -54,3 +54,11 @@ After cloning the [git repository](https://github.com/soctrace-inria/framesoc) f
 * Launch the Framesoc Eclipse Application
   * Right click on the `fr.inria.soctrace.framesoc.core` plugin
   * _Run As -> Eclipse Application_
+
+## Java Heap Issue
+In order to be able to use Framesoc you might need to increase the maximum amount of memory available for the JVM, setting it to at least 4096 MB for best performance. To do this, you need to: 
+- Go to _Run -> Run Configurations..._ 
+- Select the entry on the left corresponding to the _Eclipse Application_ launch configuration you created when launching Framesoc for the first time. 
+- Select the _Arguments_ tab.  
+- Add (or modify) the `-Xmx` argument in the _VM arguments_ text box, with the following: 
+  `-Xmx4096m`  
