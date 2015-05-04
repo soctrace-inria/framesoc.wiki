@@ -65,3 +65,6 @@ In order to be able to use Framesoc you might need to increase the maximum amoun
 - Select the _Arguments_ tab.  
 - Add (or modify) the `-Xmx` argument in the _VM arguments_ text box, with the following: 
   `-Xmx4096m`  
+
+## Using Eclipse working sets
+Having to work with several plugins from different repositories (`framesoc`, `framesoc.importers`) it could be usefull to use the [working sets](http://help.eclipse.org/luna/index.jsp?topic=%2Forg.eclipse.platform.doc.isv%2Fguide%2FwrkAdv_workingsets.htm) in the _Project Explorer_. A convenient configuration could be to create one working set for each repository.
