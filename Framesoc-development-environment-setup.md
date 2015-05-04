@@ -40,6 +40,7 @@ After cloning the [git repository](https://github.com/soctrace-inria/framesoc) f
     * _File -> Import -> General -> Existing Projects into Workspace_
     * Set the repository `src` as root directory
     * Be sure that all projects folders are checked
+    * Do **not** check _Copy projects into workspace_
     * Press Finish
 
 * Import in the Eclipse workspace also the plugins available in the [framesoc.importers](https://github.com/soctrace-inria/framesoc.importers) repository
