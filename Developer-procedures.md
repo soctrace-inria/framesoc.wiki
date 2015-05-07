@@ -78,10 +78,14 @@ Note that the version must have the format `x.y.z`.
 - Different issues are grouped into [milestones](https://github.com/soctrace-inria/framesoc/milestones).
 - Milestones correspond to new releases.
 - Milestone names are the same as the tag that will be use for the GitHub release (e.g., `vx.y.z`).
-- The development of each **issue** is done in a specific **branch** of the master. For example, the issue #106 could be managed on a branch named `issue106-metadata`.
-- Only when the issue is closed and the code tested enough, the issue branch is merged into the master and the branch is deleted.
-- **The master should always contain a stable version**.
-- When all the issues of the milestone are closed, we can close the milestone and [make a release](https://github.com/soctrace-inria/framesoc/wiki/Developer-procedures#release-framesoc).
+- The development of all the issues of a given **milestone** is done in a specific **branch** of the master. For example, the milestone `v1.0.6` could be managed on a branch named `milestone-1.0.6`.
+- When an issue has been dealt with, some **test** are done to verify that all is good and the issue is closed.
+- When all the issues of the milestone are closed, the following steps are done:
+  - Some **general tests** are done to verify that all the issues of the milestone are actually done.
+  - The user documentation (`framesoc.doc` repository) is updated, if necessary.
+  - The milestone branch is merged into the master and the branch is deleted.
+  - The milestone is closed on GitHub and we can [make a release](https://github.com/soctrace-inria/framesoc/wiki/Developer-procedures#release-framesoc).
+- Note: **The master should always contain a stable version**.
 
 ## External contributions
 
