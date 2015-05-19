@@ -21,7 +21,10 @@ This page describes how to install a standalone version of Framesoc using the up
 - After the restart following a fresh installation, a configuration wizard will automatically pop up to perform the initial configuration.
 - If no wizard is shown (because, for example, you already had a `soctrace.conf` configuration file in your Eclipse installation directory), do the following:
   - Launch the Framesoc perspective: _Windows > Open Perspective > Other... > Framesoc_
-  - Launch the wizard: _Framesoc > Management > Initialize System_
+  - Launch the wizard: 
+    - Menu _Framesoc > Preferences_
+    - Select the _Database_ tab
+    - Press the _Launch DBMS Configuration_ button
 
 ## Java Heap Issue
 In order to be able to use Framesoc you might need to increase the maximum amount of memory available for the JVM, setting it to at least 4096 MB for best performance. To do this, you need to:
