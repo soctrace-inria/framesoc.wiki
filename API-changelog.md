@@ -1,5 +1,8 @@
 This wiki page contains the API changelog for each Framesoc release introducing API changes.
 
+# v1.0.8
+* Fixed a typo in TraceDBObject and thus the function `openNewIstance()` is now named `openNewInstance()`. 
+
 # v1.0.6
 * The Framesoc configuration file contains a new variable `trace_db_eid_indexing` whose possible values are `true` and `false`. It enables or disables the automatic creation of a DB index on the `EVENT_ID` column in the `EVENT_PARAM` table. Default value is `false`.
 * The Framesoc configuration variable `trace_db_indexing` is now called `trace_db_ts_indexing`, to make it clear that it is related to the timestamp. Default value is `true`.
