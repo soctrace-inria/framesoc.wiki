@@ -6,13 +6,13 @@ To use Framesoc in command lines, you must launch an Eclipse with [Framesoc alre
 	
 	./eclipse -application fr.inria.soctrace.framesoc.headless.framesocHeadless -nosplash <COMMAND> [OPTION]
 
-The `-application` parameter specifies which application to run (in our case the headless version of Framesoc) and the `-nosplash` tells Eclipse not to display the launching image. `<COMMAND>` is the Framesoc that is called. If no command is provided, the output should return an error and display the list of available commands. The available commands depend on the installed plugins, since they are discovered at runtime through [extension points](http://www.vogella.com/tutorials/EclipseExtensionPoint/article.html).
+The `-application` parameter specifies which application to run (in our case the headless version of Framesoc) and the `-nosplash` option tells Eclipse not to display the launching image. `<COMMAND>` is the Framesoc tool that is called. If no command is provided, the output should return an error and display the list of available commands. The available commands depend on the installed plugins, since they are discovered at runtime through [extension points](http://www.vogella.com/tutorials/EclipseExtensionPoint/article.html).
 
 ## Database setup
-The first time Framesoc is launched, if the database has not been correctly specified, then you will be prompted with a choices of operations that will let you set up the database. 
+The first time Framesoc is launched, if the database has not been correctly specified, then you will be prompted with a choice of operations that will let you set up the database. 
 
 # Supported command lines
-The following subsections describe the usage of the supported commands. The help for each command can also be accessed directly in Framesoc with the command:
+The following subsections describe the usage of the supported commands. The help for each command can be accessed directly in Framesoc with the `--help` (or `-h`) option:
 
 	./eclipse -application fr.inria.soctrace.framesoc.headless.framesocHeadless -nosplash <COMMAND> --help
 
@@ -38,8 +38,7 @@ The following subsections describe the usage of the supported commands. The help
 	 -f,--flatten-imbrication     Flatten imbricated overlapping states in
 		                          separate states
 	 -h,--help                    Print this help
-	 -t,--timestamp-shift <arg>   Specify the shift in the timestamp decimal
-		                          precision
+	 -t,--timestamp-shift <arg>   Specify the shift in the timestamp decimal precision
   ```
   
 ## print_traces
