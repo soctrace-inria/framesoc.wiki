@@ -1,6 +1,6 @@
 # Summary
 
-This page describes how to install a standalone version of Framesoc using the update site. The procedure described has been tested under Eclipse Kepler. 
+This page describes how to install a standalone version of Framesoc using the update site. The procedure described has been tested under Eclipse Luna (4.4). 
 
 # Requirements 
 - Java JRE 7
@@ -8,7 +8,7 @@ This page describes how to install a standalone version of Framesoc using the up
   is an embedded DBMS)
 
 # Install
-- Download Eclipse (**version 4.3 or higher**) and extract the corresponding archive (http://www.eclipse.org/downloads/)
+- Download Eclipse (**version 4.4 or higher**) and extract the corresponding archive (http://www.eclipse.org/downloads/)
 - Install Framesoc features:
   - From the Eclipse main menu: _Help > Install New Software..._
   - Type the following address in the text field _Work with:_
