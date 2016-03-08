@@ -4,7 +4,7 @@ This page describes how to install a standalone version of Framesoc using a Fram
 
 **Be aware that the simplest (and recommended) way to install Framesoc is using the update site, as described [here](https://github.com/soctrace-inria/framesoc/wiki/Install-and-setup-a-standalone-version-of-Framesoc-using-the-update-site).**
 
-The procedure described on this page has been tested under Eclipse Kepler. For different versions of Eclipse some change could be necessary.
+The procedure described on this page has been tested under Eclipse Luna (4.4). For different versions of Eclipse some change could be necessary.
 
 # Requirements 
 - Java JRE 7
@@ -13,7 +13,7 @@ The procedure described on this page has been tested under Eclipse Kepler. For d
 - The Framesoc archive (Framesoc-*.zip), generated using the procedure described [here](https://github.com/soctrace-inria/framesoc/wiki/Framesoc-archive-generation-with-Maven).
 
 # Procedure
-- Download Eclipse (**version 4.3 or higher**) and extract the corresponding archive (http://www.eclipse.org/downloads/)
+- Download Eclipse (**version 4.4 or higher**) and extract the corresponding archive (http://www.eclipse.org/downloads/)
 - Extract the Framesoc archive and get the feature archive contained inside (fr.inria.soctrace.maven.repository-*.zip) 
 - Install Framesoc features:
   - From the Eclipse main menu: Help -> Install new software
